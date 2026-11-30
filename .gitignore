@@ -1,0 +1,56 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+._*
+
+# Local IDE settings
+.idea/
+.vscode/
+*.code-workspace
+
+# ESP-IDF / CMake build output
+/build/
+/build-*/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/build.ninja
+/.ninja_*
+/managed_components/
+
+# Generated ESP-IDF configuration; keep sdkconfig.defaults* in version control.
+/sdkconfig
+/sdkconfig.old
+/sdkconfig.old.*
+
+# Python environments and caches used by the CAD generators
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# FreeCAD and CAD editor backups / lock files
+*.FCBak
+*.FCStd[0-9]*
+*.FCStd.lock
+*.bak
+*.dwl
+*.dwl2
+
+# Temporary files and logs
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# Local environment values; retain example templates.
+.env
+.env.*
+!.env.example
+!.env.template

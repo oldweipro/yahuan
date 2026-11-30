@@ -1,0 +1,11 @@
+{
+  "revision": "J1-V1.0",
+  "base_width_mm": 125,
+  "base_depth_mm": 90,
+  "base_thickness_mm": 8,
+  "servo_case_top_mm": 41.35,
+  "servo_reference_horn_face_mm": 48,
+  "horn_boss_clearance_mm": 10.4,
+  "turntable_diameter_mm": 26,
+  "turntable_thickness_mm": 5
+}

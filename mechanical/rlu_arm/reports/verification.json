@@ -1,0 +1,86 @@
+{
+  "revision": "J1-V1.0",
+  "parts": [
+    {
+      "part": "B01_FixedBase",
+      "label": "底板和舵机座",
+      "bbox_print_mm": [
+        125.0,
+        90.0,
+        49.35
+      ],
+      "quantity": 1,
+      "material": "PETG",
+      "mesh_closed": true,
+      "solid_valid": true,
+      "solid_volume_cm3": 109.247
+    },
+    {
+      "part": "B02_Cap",
+      "label": "舵机压盖",
+      "bbox_print_mm": [
+        20.0,
+        40.0,
+        4.0
+      ],
+      "quantity": 1,
+      "material": "PETG",
+      "mesh_closed": true,
+      "solid_valid": true,
+      "solid_volume_cm3": 3.055
+    },
+    {
+      "part": "B03_Turntable",
+      "label": "小转盘",
+      "bbox_print_mm": [
+        26.0,
+        26.0,
+        5.0
+      ],
+      "quantity": 1,
+      "material": "PETG",
+      "mesh_closed": true,
+      "solid_valid": true,
+      "solid_volume_cm3": 2.064
+    }
+  ],
+  "assembly_overlap_mm3": {
+    "B01_FixedBase/B02_Cap": 0.0,
+    "B01_FixedBase/Servo": 0.0,
+    "B01_FixedBase/Horn": 0.0,
+    "B01_FixedBase/B03_Turntable": 0.0,
+    "B02_Cap/Servo": 0.0,
+    "B02_Cap/Horn": 0.0,
+    "B02_Cap/B03_Turntable": 0.0,
+    "Servo/B03_Turntable": 0.0,
+    "Horn/B03_Turntable": 0.0
+  },
+  "rotation_envelope_clear": true,
+  "connector_window_gauge_clear": true,
+  "native_reopen_passed": true,
+  "physical_fit_verified": false,
+  "reference_horn_face_mm": 48,
+  "plate": {
+    "file": "01_J1_Base_PETG.3mf",
+    "items": [
+      {
+        "part": "B01_FixedBase",
+        "copy": 1,
+        "x_mm": 10,
+        "y_mm": 10
+      },
+      {
+        "part": "B02_Cap",
+        "copy": 1,
+        "x_mm": 143.0,
+        "y_mm": 10
+      },
+      {
+        "part": "B03_Turntable",
+        "copy": 1,
+        "x_mm": 171.0,
+        "y_mm": 10
+      }
+    ]
+  }
+}
